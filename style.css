@@ -11,3 +11,6 @@ nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:28px}
 .app img{width:88px;height:88px;border-radius:20px;border:1px solid var(--line)}
 section[lang=en]{border-top:2px solid var(--line);margin-top:56px;padding-top:36px}
 .date{margin:0;font-size:14px}
+footer{display:flex;gap:20px;align-items:center;border-top:2px solid var(--line);margin:56px 0 28px;padding-top:32px}
+footer img{width:96px;height:96px;border-radius:50%;flex:none}
+footer p{margin:4px 0;font-size:15px;line-height:1.7}
