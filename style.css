@@ -14,3 +14,4 @@ section[lang=en]{border-top:2px solid var(--line);margin-top:56px;padding-top:36
 footer{display:flex;gap:20px;align-items:center;border-top:2px solid var(--line);margin:56px 0 28px;padding-top:32px}
 footer img{width:96px;height:96px;border-radius:50%;flex:none}
 footer p{margin:4px 0;font-size:15px;line-height:1.7}
+.store{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border-radius:99px;padding:10px 24px;margin:6px 0}
